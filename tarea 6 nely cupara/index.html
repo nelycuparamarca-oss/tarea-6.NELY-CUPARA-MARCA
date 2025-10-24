@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Historia y datos de la expedición Kon Tiki (1947) - Thor Heyerdahl. Proyecto con Bootstrap">
+    <title>Historia del Kon Tiki</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-ENjdO4Dr2bkBIFxQpeoYz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe" crossorigin="anonymous">
+   
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-info">
+        <div class="container">
+            <a class="navbar-brand" href="#">Kon Tiki</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Historia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Galería</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<div class="container my-4">
+    <div class="row">
+        <aside class="col-12 col-md-4 mb-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Datos del Viaje</h5>
+                    <ul class="list-unstyled">
+                        <li><strong>Año:</strong> 1947</li>
+                        <li><strong>Líder:</strong> Thor Heyerdahl</li>
+                        <li><strong>Duración:</strong> 101 días</li>
+                        <li><strong>Distancia:</strong> 8,000 km</li>
+                        <li><strong>Desde:</strong> Callao, Perú</li>
+                        <li><strong>Hasta:</strong> Raroia, Polinesia</li>
+                        <li><strong>Velocidad promedio:</strong> 1.5 nudos</li>
+                        <li><strong>Material:</strong> Troncos de balsa</li>
+                        <li><strong>Peso:</strong> 20 toneladas</li>
+                    </ul>
+
+                    <h6>Curiosidades</h6>
+                    <ul>
+                        <li>La balsa se construyó sin usar clavos</li>
+                        <li>Llevaban 1,000 litros de agua</li>
+                        <li>Pescaron más de 200 peces durante el viaje</li>
+                        <li>Vieron tiburones casi diariamente</li>
+                        <li>La vela tenía el rostro del dios Kon-Tiki</li>
+                        <li>Grabaron un documental durante la travesía</li>
+                    </ul>
+
+                    <h6 id="contacto">Contacto</h6>
+                    <form id="contact-form" action="contact.php" method="post">
+                        <div class="mb-3">
+                            <label for="contact-nombre" class="form-label">Nombre</label>
+                            <input type="text" class="form-control" id="contact-nombre" name="nombre" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="contact-correo" class="form-label">Correo</label>
+                            <input type="email" class="form-control" id="contact-correo" name="correo" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="contact-mensaje" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="contact-mensaje" name="mensaje" rows="3" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Enviar</button>
+                    </form>
+                </div>
+            </div>
+        </aside>
+
+    <main class="col-12 col-md-8">
+    <h2>La Aventura del Kon Tiki</h2>
+    <p>
+    El <strong>Kon Tiki</strong> fue una balsa construida por el explorador noruego <strong>Thor Heyerdahl</strong> en 1947.
+    Su objetivo era demostrar que los pueblos antiguos de Sudamérica podían haber llegado a las islas de la Polinesia usando
+    embarcaciones simples hechas de troncos y cuerdas.
+    </p>
+    
+    <h3>La Teoría de Heyerdahl</h3>
+    <p>
+    Thor Heyerdahl desarrolló una teoría revolucionaria: los primeros habitantes de la Polinesia no habían llegado desde Asia,
+    sino desde Sudamérica. Su hipótesis se basaba en similitudes culturales, botánicas y arquitectónicas entre ambas regiones.
+    Los académicos de la época rechazaron su teoría, argumentando que era imposible cruzar el Pacífico en una balsa primitiva.
+    </p>
+    
+    <h3>Construcción de la Balsa</h3>
+    <p>
+    La balsa fue construida usando técnicas precolombinas auténticas. Se utilizaron nueve troncos de balsa (Ochroma pyramidale)
+    de 13.7 metros de largo, atados con cuerdas de cáñamo. No se usaron clavos ni materiales modernos. La vela era de algodón
+    y llevaba el rostro del dios Kon-Tiki Viracocha. La balsa medía 13.7 metros de largo por 5.5 metros de ancho.
+    </p>
+    
+    <h3>El Viaje Épico</h3>
+    <p>
+    La expedición partió desde el puerto del Callao (Perú) el 28 de abril de 1947. Durante 101 días, la tripulación navegó
+    más de 8.000 km por el Océano Pacífico, enfrentando tormentas, tiburones y la incertidumbre de una travesía sin precedentes.
+    La balsa se movía impulsada principalmente por las corrientes marinas y los vientos alisios.
+    </p>
+    
+    <h3>Llegada a Polinesia</h3>
+    <p>
+    El 7 de agosto de 1947, después de 101 días de navegación, la tripulación llegó a las islas Tuamotu (Polinesia Francesa),
+    específicamente al atolón de Raroia. La balsa se estrelló contra el arrecife de coral, pero todos los tripulantes
+    llegaron sanos y salvos a tierra firme, demostrando que la travesía era posible.
+    </p>
+    
+    <h3>Legado Científico</h3>
+    <p>
+    Aunque las pruebas genéticas posteriores confirmaron que los polinesios provienen de Asia, la expedición Kon Tiki
+    demostró que los viajes transpacíficos eran técnicamente posibles. Heyerdahl abrió nuevas perspectivas sobre
+    las migraciones humanas y la navegación antigua. Su libro "Kon Tiki" se convirtió en un bestseller mundial.
+    </p>
+    
+    <h3>Impacto Cultural y Científico</h3>
+    <p>
+    La expedición Kon Tiki revolucionó la antropología y la arqueología marítima. Heyerdahl demostró que las civilizaciones
+    antiguas tenían capacidades de navegación mucho más avanzadas de lo que se creía. Su trabajo inspiró a generaciones
+    de exploradores y científicos a reconsiderar las teorías sobre las migraciones humanas prehistóricas.
+    </p>
+    
+    <h3>Documental y Premios</h3>
+    <p>
+    La expedición fue filmada y se convirtió en un documental que ganó el Oscar a Mejor Documental en 1951. El libro
+    "Kon Tiki" ha sido traducido a más de 70 idiomas y vendió millones de copias en todo el mundo. La historia
+    también inspiró películas, series de televisión y numerosos estudios académicos.
+    </p>
+    
+    <h3>Museo y Preservación</h3>
+    <p>
+    El nombre "Kon Tiki" proviene del dios solar Viracocha, una deidad inca que, según la leyenda, viajó por el mar
+    llevando la civilización a otras tierras. Hoy, la balsa original se exhibe en el Museo Kon Tiki en Oslo, Noruega,
+    junto con artefactos de la expedición y exposiciones sobre las culturas precolombinas y polinesias.
+    </p>
+    
+    <h3>Expediciones Posteriores</h3>
+    <p>
+    Después del éxito de Kon Tiki, Heyerdahl realizó otras expediciones importantes: Ra I y Ra II (1970-1971) para
+    demostrar que los antiguos egipcios podrían haber llegado a América, y Tigris (1977-1978) para estudiar las rutas
+    comerciales del antiguo Oriente Medio. Cada expedición aportó nuevos conocimientos sobre la navegación antigua.
+    </p>
+    
+    <h3>Reconocimientos y Honores</h3>
+    <p>
+    Thor Heyerdahl recibió numerosos premios y reconocimientos, incluyendo la Medalla de Oro de la Real Sociedad
+    Geográfica de Londres, el Premio Nobel Alternativo, y fue nombrado Doctor Honoris Causa por varias universidades.
+    Su trabajo sigue siendo estudiado y respetado en círculos académicos y de exploración.
+    </p>
+    <img src="nala.jpeg" alt="Balsa Kon Tiki" width="250px" height="250px">
+
+    <h3>Tripulación Completa del Kon Tiki</h3>
+    <p>
+    La expedición Kon Tiki contó con seis valientes tripulantes que se embarcaron en esta aventura sin precedentes.
+    Cada uno aportó habilidades únicas que fueron fundamentales para el éxito de la misión.
+    </p>
+    <div class="crew-cards">
+    <div class="card">
+        <h2>Thor Heyerdahl</h2>
+        <p><strong>Rol:</strong> Líder / Explorador</p>
+        <p><strong>Edad:</strong> 38 años</p>
+        <p><strong>Nacionalidad:</strong> Noruego</p>
+        <p><strong>Biografía:</strong> Antropólogo y explorador que desarrolló la teoría de migración transpacífica. 
+        Fue el cerebro detrás de toda la expedición y escribió el famoso libro "Kon Tiki".</p>
+        <img src="nili.jpeg" alt="Thor Heyerdahl" width="250px" height="250px">
+    </div>
+    <div class="card">
+        <h4>Erik Hesselberg</h4>
+        <p><strong>Rol:</strong> Navegante / Artista</p>
+        <p><strong>Edad:</strong> 30 años</p>
+        <p><strong>Nacionalidad:</strong> Noruego</p>
+        <p><strong>Biografía:</strong> Marinero experimentado y artista. Pintó el rostro del dios Kon-Tiki en la vela 
+        y fue responsable de la navegación durante toda la travesía.</p>
+        <img src="erick.jpeg" alt="Erik Hesselberg" width="250px" height="250px">
+    </div>
+    <div class="card">
+        <h4>Bengt Danielsson</h4>
+        <p><strong>Rol:</strong> Sociólogo / Cocinero</p>
+        <p><strong>Edad:</strong> 32 años</p>
+        <p><strong>Nacionalidad:</strong> Sueco</p>
+        <p><strong>Biografía:</strong> Antropólogo especializado en culturas polinesias. Se encargó de la alimentación 
+        de la tripulación y documentó las observaciones culturales durante el viaje.</p>
+        <img src="nel.jpg" alt="Bengt Danielsson" width="250px" height="250px">
+    </div>
+    <div class="card">
+        <h4>Torstein Raaby</h4>
+        <p><strong>Rol:</strong> Radio / Comunicaciones</p>
+        <p><strong>Edad:</strong> 34 años</p>
+        <p><strong>Nacionalidad:</strong> Noruego</p>
+        <p><strong>Biografía:</strong> Operador de radio experto que mantuvo comunicación con el mundo exterior. 
+        Sus transmisiones permitieron seguir la expedición desde tierra firme.</p>
+        <img src="torstein.webp" alt="Torstein Raaby" width="250px" height="250px">
+    </div>
+    <div class="card">
+        <h4>Herman Watzinger</h4>
+        <p><strong>Rol:</strong> Ingeniero / Técnico</p>
+        <p><strong>Edad:</strong> 35 años</p>
+        <p><strong>Nacionalidad:</strong> Noruego</p>
+        <p><strong>Biografía:</strong> Ingeniero técnico que se encargó del mantenimiento de la balsa y los equipos.
+        Su experiencia fue crucial para mantener la embarcación en condiciones durante toda la travesía.</p>
+        <img src="nala.jpeg" alt="Herman Watzinger" width="250px" height="250px">
+    </div>
+    <div class="card">
+        <h4>Knut Haugland</h4>
+        <p><strong>Rol:</strong> Radio / Navegación</p>
+        <p><strong>Edad:</strong> 33 años</p>
+        <p><strong>Nacionalidad:</strong> Noruego</p>
+        <p><strong>Biografía:</strong> Experto en comunicaciones y navegación. Veterano de la Segunda Guerra Mundial,
+        aportó su experiencia militar y conocimientos técnicos para la supervivencia en el mar.</p>
+        <img src="erick.jpeg" alt="Knut Haugland" width="250px" height="250px">
+        
+    </div>
+    </div>
+    
+    <h3>Impacto Histórico y Legado</h3>
+    <p>
+    La expedición Kon Tiki marcó un antes y un después en la historia de la exploración y la antropología. No solo demostró
+    la viabilidad de los viajes transpacíficos en embarcaciones primitivas, sino que también cambió la forma en que los
+    científicos entienden las migraciones humanas y el intercambio cultural entre civilizaciones distantes.
+    </p>
+    
+    <h3>Influencia en la Cultura Popular</h3>
+    <p>
+    La historia de Kon Tiki ha inspirado innumerables obras de arte, literatura, música y cine. Desde documentales
+    educativos hasta películas de Hollywood, la aventura de Heyerdahl y su tripulación continúa capturando la imaginación
+    de personas de todas las edades en todo el mundo.
+    </p>
+    
+    <h3>Relevancia Actual</h3>
+    <p>
+    En la era moderna, la expedición Kon Tiki sigue siendo relevante como ejemplo de determinación humana, innovación
+    científica y espíritu aventurero. Su legado perdura en museos, libros de texto y como inspiración para nuevas
+    generaciones de exploradores y científicos.
+    </p>
+    
+
+        <section class="mt-4">
+                <h3>Más historia</h3>
+                <div class="accordion" id="moreHistoryAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingOne">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                Contexto y lecciones
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#moreHistoryAccordion">
+                            <div class="accordion-body">
+                                <p>Además de la épica travesía de 1947, el legado del Kon Tiki incluye múltiples lecciones sobre trabajo en equipo,
+                                diseño experimental y comunicación científica. Thor Heyerdahl no solo quería probar una hipótesis técnica; su
+                                expedición revitalizó el interés público por la exploración.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingTwo">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                Controversias y críticas
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#moreHistoryAccordion">
+                            <div class="accordion-body">
+                                <p>La interpretación de Heyerdahl sobre el origen de los polinesios fue criticada por muchos antropólogos y genetistas.
+                                Aun así, la expedición estimuló nuevas investigaciones y debates científicos.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingThree">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                Aportes técnicos
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#moreHistoryAccordion">
+                            <div class="accordion-body">
+                                <p>La expedición aportó observaciones prácticas sobre navegación, corrientes y logística. Estos datos han sido
+                                útiles en estudios sobre rutas migratorias y arqueología marítima.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-end mt-2"><em>— Paulino Esteban</em></p>
+        </section>
+        </main>
+    </div> <!-- /.row -->
+</div> <!-- /.container -->
+
+<footer class="bg-dark text-white text-center py-3 mt-4">
+    <div class="container">© 2025 - Paulino Esteban - Tarea 2do Parcial - GitHub Pages</div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-qENjdO4Dr2bkBIFxQpeoYz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe" crossorigin="anonymous"></script>
+
+
+<div class="modal fade" id="responseModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="responseModalLabel">Respuesta</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="responseModalBody">
+                <!-- Mensaje dinámico -->
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+// Envío AJAX del formulario de contacto usando Fetch
+document.addEventListener('DOMContentLoaded', function () {
+    const form = document.getElementById('contact-form');
+    const responseModal = new bootstrap.Modal(document.getElementById('responseModal'));
+    const responseBody = document.getElementById('responseModalBody');
+    // Toast container
+    const toastContainer = document.createElement('div');
+    toastContainer.className = 'toast-container position-fixed bottom-0 end-0 p-3';
+    document.body.appendChild(toastContainer);
+
+    if (!form) return;
+
+    form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        const fd = new FormData(form);
+
+        try {
+            const res = await fetch(form.action, {
+                method: 'POST',
+                headers: {
+                    'X-Requested-With': 'XMLHttpRequest'
+                },
+                body: fd
+            });
+
+            const data = await res.json();
+            if (res.ok && data.success) {
+                responseBody.innerHTML = `<div class="alert alert-success">${data.message}</div>`;
+                form.reset();
+                // show toast
+                const toastEl = document.createElement('div');
+                toastEl.className = 'toast align-items-center text-bg-success border-0';
+                toastEl.role = 'alert';
+                toastEl.ariaLive = 'assertive';
+                toastEl.ariaAtomic = 'true';
+                toastEl.innerHTML = `<div class="d-flex"><div class="toast-body">${data.message}</div><button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button></div>`;
+                toastContainer.appendChild(toastEl);
+                const toast = new bootstrap.Toast(toastEl, { delay: 4000 });
+                toast.show();
+            } else {
+                const errors = data.errors || [data.message] || ['Error desconocido'];
+                responseBody.innerHTML = '<div class="alert alert-danger"><ul>' + errors.map(e => `<li>${e}</li>`).join('') + '</ul></div>';
+            }
+        } catch (err) {
+            responseBody.innerHTML = `<div class="alert alert-danger">Error al conectar con el servidor: ${err.message}</div>`;
+        }
+
+        responseModal.show();
+    });
+});
+</script>
+</body>
+</html>
